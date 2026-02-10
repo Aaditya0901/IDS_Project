@@ -1,9 +1,8 @@
 # Machine Learning-Based Network Intrusion Detection System
 
-**Author:** Aaditya  
+**Made By:** Aaditya Saraswat
 **Project Type:** Independent Research Project  
 **Date:** February 2026  
-**Target Application:** Technical University of Munich (TUM)
 
 ---
 
