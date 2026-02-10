@@ -1,0 +1,121 @@
+
+================================================================================
+INTRUSION DETECTION SYSTEM - PERFORMANCE METRICS
+================================================================================
+
+Project: ML-Based Network Intrusion Detection System
+Dataset: UNSW-NB15
+Algorithm: Random Forest (100 estimators)
+Date: February 2026
+
+================================================================================
+DATASET STATISTICS
+================================================================================
+
+Training Set:
+  Total Samples: 175,341
+  Normal Traffic: 56,000 (32%)
+  Attack Traffic: 119,341 (68%)
+  Features: 42
+
+Testing Set:
+  Total Samples: 82,332
+  Normal Traffic: 37,000 (45%)
+  Attack Traffic: 45,332 (55%)
+
+================================================================================
+OVERALL PERFORMANCE
+================================================================================
+
+Overall Accuracy: 87.27%
+Correct Predictions: 71,850 / 82,332
+Incorrect Predictions: 10,482 / 82,332
+
+================================================================================
+ATTACK DETECTION PERFORMANCE (Primary Goal)
+================================================================================
+
+Attack Detection Rate (Recall): 98.54%
+  True Positives: 44,673
+  False Negatives: 659
+  Missed Attack Rate: 1.46%
+
+Attack Precision: 81.98%
+  True Positives: 44,673
+  False Positives: 9,823
+
+================================================================================
+NORMAL TRAFFIC PERFORMANCE
+================================================================================
+
+Normal Detection Rate (Specificity): 73.45%
+  True Negatives: 27,177
+  False Positives: 9,823
+
+False Positive Rate: 26.55%
+  Normal Traffic Incorrectly Flagged: 9,823 / 37,000
+
+================================================================================
+CONFUSION MATRIX
+================================================================================
+
+                    Predicted
+                Normal      Attack      Total
+Actual  Normal  27,177      9,823      37,000
+        Attack     659     44,673      45,332
+        Total   27,836     54,496      82,332
+
+================================================================================
+F1 SCORES
+================================================================================
+
+F1-Score (Normal): 0.78
+F1-Score (Attack): 0.90
+Weighted F1-Score: 0.85
+
+================================================================================
+KEY INSIGHTS
+================================================================================
+
+ Model successfully catches 98.5% of network attacks
+ Only 659 attacks missed out of 45,332 total
+ High false positive rate (26.5%) due to training data imbalance
+ Trade-off acceptable for security applications
+ Missing an attack is costlier than investigating false alarms
+
+================================================================================
+TRAINING DATA IMBALANCE IMPACT
+================================================================================
+
+Training Distribution:
+  68% Attacks → Model sees more attack examples
+  32% Normal → Model sees fewer normal examples
+
+Result:
+  Model biased toward detecting attacks (high recall)
+  More likely to flag uncertain traffic as attacks (higher FPR)
+
+This is DESIRABLE in cybersecurity contexts!
+
+================================================================================
+COMPUTATIONAL PERFORMANCE
+================================================================================
+
+Training Time: ~45 seconds
+Model Size: ~18 MB
+Prediction Time: <1 second for 82,332 samples
+Platform: CPU (Python 3.14, scikit-learn)
+
+================================================================================
+COMPARISON TO BASELINES
+================================================================================
+
+Random Guessing: 50% accuracy
+Majority Class (always "Attack"): 55% accuracy, 100% FPR
+Our Model: 87.27% accuracy, 26.5% FPR, 98.5% recall
+
+Improvement over baselines: Significant
+
+================================================================================
+END OF METRICS REPORT
+================================================================================
