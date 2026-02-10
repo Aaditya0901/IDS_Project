@@ -1,19 +1,19 @@
 # Machine Learning-Based Intrusion Detection System
 
-## 📋 Overview
+##  Overview
 An intelligent network intrusion detection system that uses Random Forest machine learning to automatically detect cyber attacks in network traffic with 98.5% attack detection rate.
 
-## 🎯 Project Objective
+##  Project Objective
 Develop a supervised machine learning classifier capable of distinguishing between normal network traffic and malicious activity using the UNSW-NB15 benchmark dataset.
 
-## 📊 Dataset
+##  Dataset
 - **Source:** UNSW-NB15 (University of New South Wales Cyber Security Research)
 - **Training samples:** 175,341 network flow records
 - **Testing samples:** 82,332 network flow records
 - **Features:** 42 attributes including duration, protocol, byte counts, packet counts, connection states
 - **Attack types:** DoS, Exploits, Backdoors, Reconnaissance, Fuzzers, Generic, Analysis, Shellcode, Worms
 
-## 🛠️ Technologies Used
+##  Technologies Used
 - **Language:** Python 3.14.2
 - **Libraries:** 
   - pandas (data manipulation)
@@ -21,7 +21,7 @@ Develop a supervised machine learning classifier capable of distinguishing betwe
   - matplotlib & seaborn (visualization)
   - pickle (model persistence)
 
-## 🏗️ Project Structure
+##  Project Structure
 ```
 IDS_Project/
 ├── data/
@@ -41,7 +41,7 @@ IDS_Project/
 └── requirements.txt
 ```
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 ```bash
@@ -55,7 +55,7 @@ Open and run `Notebooks/exploration.ipynb` in Jupyter or VS Code.
 
 See `HOW_TO_RUN.md` for detailed instructions.
 
-## 📈 Results
+##  Results
 
 ### Performance Metrics
 - **Overall Accuracy:** 87.27%
@@ -71,7 +71,7 @@ See `HOW_TO_RUN.md` for detailed instructions.
 ### Confusion Matrix
 ![Confusion Matrix](results/confusion_matrix.png)
 
-## 🧠 Methodology
+##  Methodology
 
 1. **Data Preprocessing**
    - Label encoding for categorical features (protocol, service, state)
@@ -92,13 +92,13 @@ See `HOW_TO_RUN.md` for detailed instructions.
    - Tested on 82,332 unseen samples
    - Metrics: Accuracy, Precision, Recall, F1-Score, Confusion Matrix
 
-## 💡 Key Insights
+##  Key Insights
 
 - **Class Imbalance:** Training data contained 68% attacks vs 32% normal traffic, causing the model to be biased toward security (high recall, higher false positives)
 - **Security Trade-off:** In IDS applications, false positives are preferable to missed attacks (false negatives)
 - **Real-world Applicability:** 98.5% attack detection rate demonstrates strong potential for production deployment with threshold tuning
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - Address class imbalance using SMOTE or class weighting
 - Hyperparameter tuning for optimal precision-recall balance
@@ -106,18 +106,17 @@ See `HOW_TO_RUN.md` for detailed instructions.
 - Feature importance analysis for interpretability
 - Real-time traffic analysis integration
 
-## 📚 References
+##  References
 
 - UNSW-NB15 Dataset: https://research.unsw.edu.au/projects/unsw-nb15-dataset
 - Moustafa, N., & Slay, J. (2015). UNSW-NB15: a comprehensive data set for network intrusion detection systems
 
-## 👤 Author
+##  Author
 
-**Aaditya**  
+**Aaditya Saraswat**  
 Computer Science Student  
-Project developed for Technical University of Munich (TUM) application
 
-## 📄 Documentation
+##  Documentation
 
 - **Full Technical Report:** `Technical_Report.md`
 - **Quick Summary:** `PROJECT_SUMMARY.md`
